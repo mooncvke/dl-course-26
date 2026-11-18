@@ -11,6 +11,8 @@ env/
 
 # Local dataset
 /Ex2_CNN/dataset_ex2/
+/Ex3_train_deep_NN/dataset_ex3/
+*/dataset_ex*/
 
 # macOS
 .DS_Store
